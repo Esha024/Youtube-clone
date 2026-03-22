@@ -1,0 +1,11 @@
+.container {
+  background: #f9f9f9;
+  margin-left: 240px;
+  padding: 20px;
+  padding-top: 80px;
+  transition: 0.3s;
+}
+
+.large-container {
+  margin-left: 80px;
+}
